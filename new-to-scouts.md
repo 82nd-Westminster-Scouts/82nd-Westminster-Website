@@ -114,16 +114,14 @@ Two crests go on the uniform with the neckerchief: our own 82nd Westminster grou
 
 <div class="crests">
   <figure>
-    <img src="{{ '/assets/img/82nd-flag.jpg' | relative_url }}" alt="The 82nd Westminster flag: a white drawing of Westminster United Church with the Scouts fleur-de-lis in its round window, on a dark green background">
-    <figcaption>The 82nd Westminster flag, with Westminster United Church and the Scouts fleur-de-lis</figcaption>
+    <img src="{{ '/assets/img/82nd-crest.jpg' | relative_url }}" alt="The 82nd Westminster group crest: a dark green half-circle with a white drawing of Westminster United Church, the words Westminster United, and 82nd Wpg. in gold">
+    <figcaption>The 82nd Westminster group crest</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/img/manitoba-council-crest.jpg' | relative_url }}" alt="The Manitoba Council crest: the word Manitoba in brown, shaped like a bison, on a gold background">
     <figcaption>The Manitoba Council crest (image: <a href="https://www.scoutshop.ca/products/badge-manitoba-council">Scout Shop</a>)</figcaption>
   </figure>
 </div>
-
-{% include todo.html text="Swap the flag for a photo of the 82nd group crest once we have one (lay it flat, no people in the shot)." %}
 
 ## The Scout Promise and Law
 
