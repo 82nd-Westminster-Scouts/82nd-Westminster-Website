@@ -30,8 +30,6 @@ Your donation pays for:
 
 <p><a class="btn btn-alt" href="{{ site.zeffy_url }}">Donate through Zeffy</a></p>
 
-{% include todo.html text="Paste the 82nd's Zeffy form link into _config.yml (zeffy_url)." %}
-
 ## Other ways to help
 
 - **Donate gear.** Good-condition tents, sleeping bags, packs and mess kits go straight into our gear library. [Email us](mailto:82westminsterscouting@gmail.com) first so we can check what we need.

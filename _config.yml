@@ -4,8 +4,8 @@ url: ""
 baseurl: ""
 email: 82westminsterscouting@gmail.com
 instagram: https://www.instagram.com/82ndwestminsterscouts
-# TODO: paste the 82nd's Zeffy donation form link here
-zeffy_url: "#zeffy-link-coming"
+# Zeffy donation form (Donate buttons on the Support page)
+zeffy_url: https://www.zeffy.com/en-CA/donation-form/general-donations-82
 # Scouts Tracker sign-in page for each section
 scoutstracker_beavers: https://scoutstracker.ca/beavers/
 scoutstracker_cubs: https://scoutstracker.ca/cubs/
