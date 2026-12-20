@@ -10,7 +10,7 @@ lede: Links and information for families already in the 82nd.
 
 | What you need | Where it lives |
 |---|---|
-| Meeting plans, camp details, permission forms, sign-ups | **Scouts Tracker:** [Beavers]({{ site.scoutstracker_beavers }}) · [Cubs]({{ site.scoutstracker_cubs }}) · [Scouts and Venturers]({{ site.scoutstracker_scouts }}). You'll get a login when you register. |
+| Meeting plans, camp details, permission forms, sign-ups | **Scouts Tracker:**<br>[Beavers]({{ site.scoutstracker_beavers }})<br>[Cubs]({{ site.scoutstracker_cubs }})<br>[Scouts and Venturers]({{ site.scoutstracker_scouts }})<br>You'll get a login when you register. |
 | Registration | [MyScouts](https://www.myscouts.ca) |
 | Registration support | [Scouts Canada Support](https://support.scouts.ca/csp) |
 | Uniforms | [Our Scout Shop group order]({{ site.uniform_order_url }}) (free shipping to the group). Between group orders, see [how to order a uniform]({{ '/costs-and-support/#uniforms' | relative_url }}). |
