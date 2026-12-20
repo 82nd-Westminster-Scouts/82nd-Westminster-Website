@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+  {% unless jekyll.environment == "production" %}
   <div class="draft-banner">Draft for review. Not public yet. Notes marked <span class="todo-inline">To confirm</span> need an answer before launch.</div>
+  {% endunless %}
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">

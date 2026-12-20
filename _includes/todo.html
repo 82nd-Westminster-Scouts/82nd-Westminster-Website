@@ -1,1 +1,1 @@
-<aside class="todo"><strong>To confirm:</strong> {{ include.text }}</aside>
+{% comment %}Shown in the local preview only. Hidden on the live site (GitHub Pages builds in "production").{% endcomment %}{% unless jekyll.environment == "production" %}<aside class="todo"><strong>To confirm:</strong> {{ include.text }}</aside>{% endunless %}
