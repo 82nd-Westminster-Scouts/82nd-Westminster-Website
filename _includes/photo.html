@@ -1,0 +1,6 @@
+{% if include.file %}<figure class="photo{% if include.wide %} wide{% endif %}{% if include.full %} full{% endif %}">
+  <img src="{{ '/assets/img/' | append: include.file | relative_url }}" alt="{{ include.alt | default: include.idea }}" {% if include.focus %}style="object-position: {{ include.focus }}" {% endif %}loading="lazy" onerror="this.parentNode.classList.add('missing')">
+  <div class="ph-box"><span>Photo to come</span><em>{{ include.idea }}</em></div>
+</figure>{% else %}<figure class="photo-placeholder{% if include.wide %} wide{% endif %}">
+  <div class="ph-box" role="img" aria-label="Photo to come: {{ include.idea }}"><span>Photo to come</span><em>{{ include.idea }}</em></div>
+</figure>{% endif %}

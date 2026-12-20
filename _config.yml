@@ -1,0 +1,17 @@
+title: 82nd Westminster Scouts
+description: Outdoor adventures that help Winnipeg kids become capable, independent people. Serving Wolseley, the West End and the North End.
+url: ""
+baseurl: ""
+email: 82westminsterscouting@gmail.com
+instagram: https://www.instagram.com/82ndwestminsterscouts
+# TODO: paste the 82nd's Zeffy donation form link here
+zeffy_url: "#zeffy-link-coming"
+# Scouts Tracker sign-in page for each section
+scoutstracker_beavers: https://scoutstracker.ca/beavers/
+scoutstracker_cubs: https://scoutstracker.ca/cubs/
+scoutstracker_scouts: https://scoutstracker.ca/scouts/
+# TODO: paste the current Scout Shop group order link here (update it whenever it changes)
+uniform_order_url: "#group-order-link-coming"
+address: Westminster United Church, 745 Westminster Ave, Winnipeg (side door)
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock]

@@ -1,0 +1,119 @@
+---
+layout: default
+title: New to Scouts
+permalink: /new-to-scouts/
+hero: New to Scouts? Start here.
+lede: Everything we wish every family knew before their first meeting, in plain language.
+---
+
+## Try it first: three free meetings
+
+Your child can come to **three meetings for free** before you register. Just [email us](mailto:82westminsterscouting@gmail.com) ahead of time so the leaders know to expect you. (If a section has a wait-list, we'll let you know and add you to it.)
+
+## Which section is my child in?
+
+Scouts is split into sections by age. Each section has its own name, so here's a quick decoder.
+
+<div class="sections">
+  <div class="card"><span class="tag">Ages 5 to 7</span><h3>Beavers</h3><p>The group is called a <em>Colony</em>.</p><p>Tuesdays, 6:30 to 7:30 pm</p></div>
+  <div class="card"><span class="tag">Ages 8 to 10</span><h3>Cubs</h3><p>The group is called a <em>Pack</em>.</p><p>Tuesdays, 6:30 to 8:00 pm</p></div>
+  <div class="card"><span class="tag">Ages 11 to 14</span><h3>Scouts</h3><p>The group is called a <em>Troop</em>.</p><p>Wednesdays, 6:30 to 8:30 pm</p></div>
+  <div class="card"><span class="tag">Ages 14 to 17</span><h3>Venturers</h3><p>The group is called a <em>Company</em>.</p><p>Wednesdays, 6:30 to 8:30 pm</p></div>
+</div>
+
+All meetings are at **Westminster United Church, 745 Westminster Ave**. Come in through the side door.
+
+## What a meeting is actually like
+
+Honestly? Busy, a bit noisy, and often outside. Meetings mix games, skill-building (knots, first aid, fire safety, navigation) and planning for the next adventure. Kids will sometimes come home muddy. That's a good sign.
+
+{% include photo.html file="new-meeting.jpg" alt="Three Scouts outdoors during Jamboree on the Air" focus="50% 37%" idea="A regular meeting night: a game, a craft or a skills station" %}
+
+### A typical evening
+
+1. **Arrival.** Youth wait outside the meeting room until the leaders invite them in.
+2. **Getting settled.** Each youth joins their small group, a team of kids who work together all year.
+3. **Opening.** Every meeting begins together, with a song, a short ceremony or a flag raising.
+4. **Learning a skill.** Most of the evening is spent learning one or two skills, usually through games and hands-on challenges.
+5. **Closing.** The meeting ends with a closing ceremony. Parents pick up their kids right after it.
+
+## What the year involves
+
+Scouts runs **September to August**. Meetings are weekly, and there are camps and outings through the year, most of them in spring and summer. It's a real commitment, and the kids who stick with it get the most out of it. See [Our Adventures]({{ '/adventures/' | relative_url }}) for the full year.
+
+## Common questions
+
+<details>
+<summary>How much does it cost?</summary>
+<p>There's a yearly Scouts Canada registration fee, $1 weekly dues, a uniform, and camp fees through the year. Fee support is available and many of our families use it. See <a href="{{ '/costs-and-support/' | relative_url }}">Costs &amp; Support</a> for the details.</p>
+</details>
+
+<details>
+<summary>Isn't Scouts just for boys?</summary>
+<p>Not for a long time. Scouts Canada first welcomed girls in 1972, and every section has been open to all youth since 1998. Every section of the 82nd welcomes kids of all genders.</p>
+</details>
+
+<details>
+<summary>We meet in a church. Is Scouts religious?</summary>
+<p>Westminster United Church kindly hosts our meetings, but Scouts isn't tied to any one religion, and your family doesn't need to belong to one.</p>
+<p>Spirituality is part of the Scouts Canada program in a broad sense: youth have experiences where they recognize they are part of a larger spiritual reality. For some, that's a relationship with God. For others, it's a connection with nature or with the global community. Through the program's Beliefs and Values activities, youth explore their own values and beliefs and learn to respect the diversity of cultures and faiths around them.</p>
+<p>Our leaders don't teach religion. They respect each family's beliefs and make sure every youth feels welcome. (Source: <a href="https://scouts.ca/programs/sections/canadian-path.html">Scouts Canada, the Canadian Path</a>)</p>
+</details>
+
+<details>
+<summary>Does my child need a uniform right away?</summary>
+<p>Not for the free trial meetings. Once you've registered, you only need to buy the <strong>base uniform</strong>:</p>
+<ul>
+  <li><strong>Beavers:</strong> the vest and hat</li>
+  <li><strong>Cubs:</strong> the jersey</li>
+  <li><strong>Scouts and Venturers:</strong> the shirt</li>
+</ul>
+<p>The group provides everything that goes on it: the neckerchief, the woggle (the ring that holds the neckerchief) and all the badges. See <a href="{{ '/costs-and-support/' | relative_url }}#uniforms">how to order a uniform</a>.</p>
+</details>
+
+
+<details>
+<summary>My kid has never camped. Is that okay?</summary>
+<p>Absolutely. Independence is what this program is all about. We've had kids like yours many, many times. Most of the time they have so much fun they forget to be nervous. And if they do get homesick, our leaders are no strangers to helping a child through it.</p>
+</details>
+
+<details>
+<summary>Is the program any good?</summary>
+<p>We think so, and our own calendar backs it up:</p>
+<ul>
+  <li><strong>Something on almost every week, all year.</strong> Across our sections we run about 165 meetings, outings and camps a year.</li>
+  <li><strong>Real time outdoors.</strong> Since 2021 we've run 37 overnight trips, adding up to more than 100 nights of camping, from Family Camp to a six-night summer camp at Camp Alloway. Last year nearly 60 of our events happened away from the church hall.</li>
+  <li><strong>Traditions that last.</strong> Family Camp has run every year since at least 2021. The Klondike Derby and Wilderness Challenge have been on our calendar for five years running.</li>
+  <li><strong>Plenty of adults.</strong> 16 active volunteer leaders for 57 youth: about one leader for every four kids, many with years of outdoor experience.</li>
+  <li><strong>Kids do the planning.</strong> Youth plan the camp menus and the hikes, then carry those plans out.</li>
+</ul>
+<p>The 82nd isn't a list of generic activities to fill an evening. Every meeting builds toward a real adventure, where youth learn skills and then prove them on the trail, on the water and at camp.</p>
+<p class="small-note">Numbers from our Scouts Tracker calendar, October 2021 to December 2026.</p>
+</details>
+
+<details>
+<summary>Can parents help out?</summary>
+<p>Yes, and we'd love it. Many of our leaders started as parents. See <a href="{{ '/volunteer/' | relative_url }}">Volunteer</a>.</p>
+</details>
+
+## The Scout Promise and Law
+
+Every youth makes the Scout Promise when they're invested (formally welcomed) into the group.
+
+<div class="table-scroll">
+<table class="promise">
+  <thead>
+    <tr><th>Section</th><th>Promise</th><th>Law</th></tr>
+  </thead>
+  <tbody>
+    <tr><th>Beavers<br><small>ages 5 to 7</small></th><td>I promise to be kind and to help take care of the world.</td><td>A Beaver has fun, works hard and helps family and friends.</td></tr>
+    <tr><th>Cubs<br><small>ages 8 to 10</small></th><td>I promise to do my best, to be true to myself, to do my duty to my country; to keep the law of the Wolf Cub Pack, and to do a good turn for somebody every day.</td><td>The Cub respects the Old Wolf; the Cub respects themselves.</td></tr>
+    <tr><th>Scouts and Venturers<br><small>ages 11 to 17</small></th><td>On my honour, I promise that I will do my best, to respect my country and my beliefs, to help other people at all times, and to carry out the spirit of the Scout Law.</td><td>A Scout is helpful and trustworthy, kind and cheerful, considerate and clean, and wise in the use of all resources.</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="small-note">Wording from <a href="https://www.scouts.ca/about/about.html">Scouts Canada</a>. Adult volunteers make the same Promise as Scouts and Venturers.</p>
+
+<div class="callout">
+<strong>Ready to try it?</strong> Email <a href="mailto:82westminsterscouting@gmail.com">82westminsterscouting@gmail.com</a> with your child's age and we'll set up their first free meeting.
+</div>

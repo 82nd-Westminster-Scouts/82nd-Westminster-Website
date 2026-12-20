@@ -1,0 +1,46 @@
+# 82nd Westminster Scouts website (draft)
+
+A simple static website built with [Jekyll](https://jekyllrb.com) and hosted free on GitHub Pages.
+
+## Editing a page
+
+Each page is a plain text Markdown file in this folder:
+
+| Page | File |
+|---|---|
+| Home | `index.md` |
+| New to Scouts | `new-to-scouts.md` |
+| Our Adventures | `adventures.md` |
+| Costs & Support | `costs-and-support.md` |
+| Volunteer | `volunteer.md` |
+| Support the 82nd | `support.md` |
+| Families Hub | `families.md` |
+
+On github.com, open the file, click the pencil icon, make your change, and choose
+"Create a new branch and start a pull request". An adult reviewer approves it, and
+the site rebuilds by itself a minute after it's merged.
+
+- Menu links: `_data/nav.yml`
+- Contact email, Instagram, Zeffy link, address: `_config.yml`
+- Look and feel: `assets/css/style.css`
+- Page frame (header, footer): `_layouts/default.html`
+
+## Photos
+
+Only use photos of youth whose families have given photo consent. Put photos in
+`assets/img/` and replace a placeholder like
+`{% include photo.html idea="..." %}` with `![What the photo shows](/assets/img/name.jpg)`.
+Always write a short description in the square brackets for screen readers.
+
+## Draft notes
+
+Yellow "To confirm" boxes (`{% include todo.html text="..." %}`) mark things that
+need an answer before launch. Remove them as they're resolved, and remove the
+draft banner in `_layouts/default.html` when the site goes live.
+
+## Preview on your own computer (optional)
+
+    gem install bundler && bundle install
+    bundle exec jekyll serve
+
+Then open http://localhost:4000.

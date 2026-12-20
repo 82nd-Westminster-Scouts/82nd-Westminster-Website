@@ -1,0 +1,54 @@
+# 82nd Westminster Scouts website
+#
+# ALLOWLIST: everything in this folder is ignored unless it is listed below.
+# A new file is never published by accident; to publish one, add a "!" line for it.
+#
+# Never allow: consent-review.*, photo option folders (caddy/, hero-options/,
+# new-options/, volunteer-options/, old/), SOURCES.md / PHOTO-SOURCES.md,
+# review pages (caddy.html, hero-options.html), unblurred originals, tokens,
+# roster or Scouts Tracker data, face crops from the photo tool.
+# Only add a photo after its consent review shows CLEAR.
+
+/*
+
+# Site config and pages
+!/.gitignore
+!/_config.yml
+!/Gemfile
+!/README.md
+!/index.md
+!/new-to-scouts.md
+!/adventures.md
+!/costs-and-support.md
+!/volunteer.md
+!/support.md
+!/families.md
+!/CNAME
+
+# Templates
+!/_data/
+!/_includes/
+!/_layouts/
+
+# Styles
+!/assets/
+/assets/*
+!/assets/css/
+
+# Photos: only the ones in use on the pages, each with a CLEAR consent review
+!/assets/img/
+/assets/img/*
+!/assets/img/logo.png
+!/assets/img/home-hero.jpg
+!/assets/img/new-meeting.jpg
+!/assets/img/adventures-hero.jpg
+!/assets/img/adventures-winter.jpg
+!/assets/img/adventures-leading.jpg
+!/assets/img/costs-gear.jpg
+!/assets/img/volunteer-leaders.jpg
+!/assets/img/support-camp.jpg
+
+# Build output (also covered by the rule at the top)
+_site/
+.jekyll-cache/
+.sass-cache/
