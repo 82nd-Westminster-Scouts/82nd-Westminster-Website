@@ -96,6 +96,35 @@ Scouts runs **September to August**. Meetings are weekly, and there are camps an
 <p>Yes, and we'd love it. Many of our leaders started as parents. See <a href="{{ '/volunteer/' | relative_url }}">Volunteer</a>.</p>
 </details>
 
+## Our colours
+
+The 82nd's colours are **merlot** and **forest green**. You'll see them on the neckerchief every youth wears: a merlot body with a forest green border. The group gives each youth their neckerchief when they join.
+
+<div class="colours">
+  <figure class="necker">
+    <img src="{{ '/assets/img/necker.svg' | relative_url }}" alt="The 82nd Westminster neckerchief laid flat: a merlot triangle with a forest green border">
+  </figure>
+  <div class="swatches">
+    <div class="swatch"><span style="background:#6D1A36"></span>Merlot</div>
+    <div class="swatch"><span style="background:#23502F"></span>Forest green</div>
+  </div>
+</div>
+
+Two crests go on the uniform with the neckerchief: our own 82nd Westminster group crest, and the Manitoba Council crest that every Scouts group in the province wears.
+
+<div class="crests">
+  <figure>
+    <img src="{{ '/assets/img/82nd-flag.jpg' | relative_url }}" alt="The 82nd Westminster flag: a white drawing of Westminster United Church with the Scouts fleur-de-lis in its round window, on a dark green background">
+    <figcaption>The 82nd Westminster flag, with Westminster United Church and the Scouts fleur-de-lis</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/manitoba-council-crest.jpg' | relative_url }}" alt="The Manitoba Council crest: the word Manitoba in brown, shaped like a bison, on a gold background">
+    <figcaption>The Manitoba Council crest (image: <a href="https://www.scoutshop.ca/products/badge-manitoba-council">Scout Shop</a>)</figcaption>
+  </figure>
+</div>
+
+{% include todo.html text="Swap the flag for a photo of the 82nd group crest once we have one (lay it flat, no people in the shot)." %}
+
 ## The Scout Promise and Law
 
 Every youth makes the Scout Promise when they're invested (formally welcomed) into the group.
