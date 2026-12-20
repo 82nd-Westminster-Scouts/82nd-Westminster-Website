@@ -41,7 +41,10 @@ automatically. Remove a box from the page once it's resolved.
 
 ## Preview on your own computer (optional)
 
-    gem install bundler && bundle install
-    bundle exec jekyll serve
+One-time setup (Ubuntu/Zorin): `sudo apt install ruby-full build-essential zlib1g-dev`
 
-Then open http://localhost:4000.
+    ./preview.sh
+
+Then open http://localhost:4000. The page refreshes by itself a moment after you
+save a file. Use `./preview.sh lan` to view it from a phone on your home network.
+Private review files and photo option folders are excluded and never served.

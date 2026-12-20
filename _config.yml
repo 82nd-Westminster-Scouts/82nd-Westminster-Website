@@ -15,4 +15,21 @@ scoutstracker_scouts: https://scoutstracker.ca/scouts/
 uniform_order_url: "https://www.scoutshop.ca/discount/GROUPSHIPPING?group_order_id=8bee791a02a72bfbb612"
 address: Westminster United Church, 745 Westminster Ave, Winnipeg (side door)
 markdown: kramdown
-exclude: [README.md, Gemfile, Gemfile.lock]
+# Never built or served, even by the local preview. Private review files and
+# photo option folders live in this folder but must not appear on any site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - preview.sh
+  - vendor/
+  - .bundle/
+  - consent-review*
+  - caddy.html
+  - hero-options.html
+  - "*SOURCES.md"
+  - assets/img/caddy/
+  - assets/img/hero-options/
+  - assets/img/new-options/
+  - assets/img/volunteer-options/
+  - assets/img/old/
