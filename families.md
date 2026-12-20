@@ -20,10 +20,6 @@ lede: Links and information for families already in the 82nd.
 
 {% include todo.html text="Check the Scouts Canada links are the ones you want families to use. The uniform link uses the group order link in _config.yml (uniform_order_url)." %}
 
-## Calendar
-
-{% include todo.html text="Scouts Tracker offers a calendar feed for each section. We could show it here as an embedded Google Calendar, but that would make event names and places public. Decide whether to show it, or just point families to Scouts Tracker." %}
-
 ## Paying dues and camp fees
 
 <p>Each camp's details tell you how to pay. Often that's a <strong>Zeffy link</strong>, which is the easiest way for us to track payments, so please use it when one is offered. Zeffy will suggest a tip for its own platform; that's optional, and you can set it to $0.</p>
