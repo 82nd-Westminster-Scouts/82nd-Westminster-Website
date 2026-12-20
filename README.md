@@ -35,8 +35,9 @@ Always write a short description in the square brackets for screen readers.
 ## Draft notes
 
 Yellow "To confirm" boxes (`{% include todo.html text="..." %}`) mark things that
-need an answer before launch. Remove them as they're resolved, and remove the
-draft banner in `_layouts/default.html` when the site goes live.
+still need an answer. They and the draft banner only show in the local preview
+(`bundle exec jekyll serve`); the live site on GitHub Pages hides them
+automatically. Remove a box from the page once it's resolved.
 
 ## Preview on your own computer (optional)
 
