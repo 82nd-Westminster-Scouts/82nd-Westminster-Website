@@ -15,6 +15,9 @@ scoutstracker_scouts: https://scoutstracker.ca/scouts/
 uniform_order_url: "https://www.scoutshop.ca/discount/GROUPSHIPPING?group_order_id=8bee791a02a72bfbb612"
 address: Westminster United Church, 745 Westminster Ave, Winnipeg (side door)
 markdown: kramdown
+# No theme: our own layout and assets/css/style.css. Without this, the local
+# preview (github-pages gem) swaps in the default Primer stylesheet.
+theme: null
 # Never built or served, even by the local preview. Private review files and
 # photo option folders live in this folder but must not appear on any site.
 exclude:
