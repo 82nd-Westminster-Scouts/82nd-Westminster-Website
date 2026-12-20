@@ -10,8 +10,9 @@ zeffy_url: https://www.zeffy.com/en-CA/donation-form/general-donations-82
 scoutstracker_beavers: https://scoutstracker.ca/beavers/
 scoutstracker_cubs: https://scoutstracker.ca/cubs/
 scoutstracker_scouts: https://scoutstracker.ca/scouts/
-# TODO: paste the current Scout Shop group order link here (update it whenever it changes)
-uniform_order_url: "#group-order-link-coming"
+# Current Scout Shop group order share link (the order "on hold" on scoutshop.ca/pages/group-ordering).
+# Update it when a new group order is opened; ../scoutshop-scraper prints the current one.
+uniform_order_url: "https://www.scoutshop.ca/discount/GROUPSHIPPING?group_order_id=8bee791a02a72bfbb612"
 address: Westminster United Church, 745 Westminster Ave, Winnipeg (side door)
 markdown: kramdown
 exclude: [README.md, Gemfile, Gemfile.lock]
