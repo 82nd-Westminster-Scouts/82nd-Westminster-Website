@@ -41,7 +41,7 @@ automatically. Remove a box from the page once it's resolved.
 
 ## Preview on your own computer (optional)
 
-One-time setup (Ubuntu/Zorin): `sudo apt install ruby-full build-essential zlib1g-dev`
+One-time setup (Ubuntu/Zorin): `sudo apt install ruby-full build-essential zlib1g-dev libssl-dev libffi-dev libyaml-dev`
 
     ./preview.sh
 
