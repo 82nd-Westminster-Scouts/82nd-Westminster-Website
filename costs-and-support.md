@@ -10,12 +10,12 @@ lede: We want every family to know the real costs up front, and to know that hel
 
 | What | How much | Notes |
 |---|---|---|
-| Scouts Canada registration | about $295 a year | Paid to Scouts Canada when you register. Fee support is available. |
+| Scouts Canada registration | $295 a year (2026-27) | Paid to Scouts Canada when you register. Fee support is available. |
 | Weekly dues | $1 a week | Youth bring this themselves. It teaches them to be responsible for money. |
 | Base uniform | about $46 to $62 | One-time, plus a new size as kids grow. The group provides the neckerchief, woggle and badges. |
 | Camps and outings | varies by event | Posted ahead of each camp. Many are kept low with help from donors. |
 
-{% include todo.html text="Confirm the 2026-27 registration fee (the $295 comes from the Parent Info Night slides) and add a typical camp fee range." %}
+{% include todo.html text="Add a typical camp fee range. For example, Cubs in the Woods 2026 cost about $100 per youth for a weekend." %}
 
 ## Uniforms {#uniforms}
 
