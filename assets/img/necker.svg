@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" role="img" aria-labelledby="t">
-  <title id="t">The 82nd Westminster neckerchief laid flat: a merlot triangle with a forest green border</title>
+  <title id="t">The 82nd Westminster neckerchief laid flat: a maroon triangle with a forest green border</title>
   <!-- green border along the two short edges -->
   <path d="M20 20 L420 20 L220 220 Z" fill="#23502F" stroke="#23502F" stroke-width="4" stroke-linejoin="round"/>
-  <!-- merlot body -->
+  <!-- maroon body -->
   <path d="M58 20 L382 20 L220 182 Z" fill="#6D1A36"/>
 </svg>

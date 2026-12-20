@@ -98,14 +98,14 @@ Scouts runs **September to August**. Meetings are weekly, and there are camps an
 
 ## Our colours
 
-The 82nd's colours are **merlot** and **forest green**. You'll see them on the neckerchief every youth wears: a merlot body with a forest green border. The group gives each youth their neckerchief when they join.
+The 82nd's colours are **maroon** and **forest green**. You'll see them on the neckerchief every youth wears: a maroon body with a forest green border. The group gives each youth their neckerchief when they join.
 
 <div class="colours">
   <figure class="necker">
-    <img src="{{ '/assets/img/necker.svg' | relative_url }}" alt="The 82nd Westminster neckerchief laid flat: a merlot triangle with a forest green border">
+    <img src="{{ '/assets/img/necker.svg' | relative_url }}" alt="The 82nd Westminster neckerchief laid flat: a maroon triangle with a forest green border">
   </figure>
   <div class="swatches">
-    <div class="swatch"><span style="background:#6D1A36"></span>Merlot</div>
+    <div class="swatch"><span style="background:#6D1A36"></span>Maroon</div>
     <div class="swatch"><span style="background:#23502F"></span>Forest green</div>
   </div>
 </div>
