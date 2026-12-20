@@ -37,7 +37,7 @@ There are two ways to order from the Scout Shop:
 
 If you're using fee support, we can place the uniform order for you. See below.
 
-{% include todo.html text="Paste the next group order link into _config.yml (uniform_order_url) when you open one. The last one found in Slack closed on August 26, 2026." %}
+{% include todo.html text="The group order link in _config.yml (uniform_order_url) is the order opened October 13, 2026. When a new group order is opened, paste its link there." %}
 
 ## Help with fees
 
