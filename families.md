@@ -20,6 +20,12 @@ lede: Links and information for families already in the 82nd.
 
 {% include todo.html text="Check the Scouts Canada links are the ones you want families to use. The uniform link uses the group order link in _config.yml (uniform_order_url)." %}
 
+## Calendar
+
+Upcoming meetings, camps and events for all sections. Details, forms and sign-ups are on Scouts Tracker.
+
+<iframe src="https://scoutstracker.ca/embed/all/11-4640-d95db8e0fd478ce504a1?mode=1" title="82nd Westminster calendar from Scouts Tracker" width="100%" height="600" style="border:0" loading="lazy"></iframe>
+
 ## Paying dues and camp fees
 
 <p>Each camp's details tell you how to pay. Often that's a <strong>Zeffy link</strong>, which is the easiest way for us to track payments, so please use it when one is offered. Zeffy will suggest a tip for its own platform; that's optional, and you can set it to $0.</p>
