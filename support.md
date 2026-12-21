@@ -26,8 +26,6 @@ Your donation pays for:
 
 <p>We take donations through Zeffy, a free platform for charities, so 100% of your gift reaches the 82nd. You'll get a tax receipt by email.</p>
 
-<p><strong>Why the receipt says Scouts Canada:</strong> the 82nd is a Scouts Canada group, not a separate charity. Like most Scouts groups, we don't have a charity number of our own. So Scouts Canada, a registered charity, processes your gift and issues your tax receipt, and the money is kept in the 82nd's own bank account for us to spend here in Winnipeg.</p>
-
 <p><strong>About the tip:</strong> at checkout, Zeffy suggests a tip to support its own platform. It's entirely optional. You can change it to $0 and your full donation still comes to us.</p>
 
 <p><a class="btn btn-alt" href="{{ site.zeffy_url }}">Donate through Zeffy</a></p>
