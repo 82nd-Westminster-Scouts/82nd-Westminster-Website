@@ -61,7 +61,7 @@ You don't need to buy camping gear. We lend out:
 
 Just ask your leader before a camp and it'll be ready for you.
 
-{% include photo.html file="costs-gear.jpg" alt="Scouts with packs and gear ready for a trip" focus="50% 28%" idea="Gear library: tents and packs laid out (no faces needed)" %}
+{% include photo.html file="costs-gear.jpg" alt="An 82nd leader in uniform neckerchief with a full hiking pack, outside a log cabin" focus="50% 28%" idea="Gear library: tents and packs laid out (no faces needed)" %}
 
 <div class="callout">
 <strong>Want to help another family get outdoors?</strong> <a href="{{ '/support/' | relative_url }}">Donations</a> keep camp costs low and the gear library stocked.

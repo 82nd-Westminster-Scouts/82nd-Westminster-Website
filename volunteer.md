@@ -3,7 +3,7 @@ layout: default
 title: Volunteer
 permalink: /volunteer/
 hero: Volunteer with the 82nd
-lede: Our volunteers are the reason we can take more kids. Right now, every spot we have is full, and more leaders means more youth get to join.
+lede: Our volunteers are the reason we can take more kids. Beavers and Cubs have a wait-list. Email us to join it. Want a guaranteed spot? When a parent volunteers as a leader, their child gets one.
 ---
 
 ## You don't need to know camping
@@ -45,7 +45,16 @@ No skills are needed to start. You'll learn a lot by volunteering, alongside lea
 
 <ol>
   <li><strong>Say hello.</strong> <a href="mailto:82westminsterscouting@gmail.com">Email us</a> and tell us which role interests you. We'll answer your questions and invite you to come see a meeting.</li>
-  <li><strong>Complete volunteer screening.</strong> Like every Scouts Canada volunteer, you'll do a few standard safety checks, including a police check and two short online courses. We'll walk you through it.</li>
+  <li><strong>Complete volunteer screening.</strong> Every Scouts Canada volunteer goes through the same steps. We'll walk you through each one:
+    <ul>
+      <li>an interview with two trained interviewers</li>
+      <li>five references</li>
+      <li>signing the Scouts Canada Code of Conduct</li>
+      <li>a police record check with a vulnerable sector check (the police check is renewed every three years)</li>
+      <li>training: Scouting Fundamentals and Respect in Sport for Activity Leaders, both online</li>
+      <li>approval by the Group Commissioner</li>
+    </ul>
+  </li>
   <li><strong>Learn alongside our leaders.</strong> Start by helping at a few meetings. You'll learn how things run, get mentoring from experienced volunteers, and build up to leading your first meeting when you feel ready.</li>
 </ol>
 
