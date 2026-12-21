@@ -4,6 +4,7 @@ title: Support the 82nd
 permalink: /support/
 hero: Help a Winnipeg kid get outdoors
 lede: Your gift goes straight to the 82nd, not to a national fund, and you'll get a tax receipt automatically.
+cta: Donate now
 ---
 
 ## Why your gift matters here

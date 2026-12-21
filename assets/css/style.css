@@ -25,6 +25,7 @@ nav a[aria-current]{color:var(--green);font-weight:700;border-bottom:2px solid v
 .hero{background:linear-gradient(180deg,#e7efe3,#fbf8f2);padding:3rem 0 2rem}
 .hero h1{font-size:2.1rem;line-height:1.2;margin:0 0 .6rem;max-width:40rem}
 .lede{font-size:1.15rem;color:var(--muted);max-width:40rem;margin:0}
+.hero-cta{margin:1.2rem 0 0}
 .content{padding-top:1.5rem;padding-bottom:3rem}
 h2{margin-top:2.5rem;line-height:1.25;color:var(--green-dark)}
 h3{margin-bottom:.3rem}

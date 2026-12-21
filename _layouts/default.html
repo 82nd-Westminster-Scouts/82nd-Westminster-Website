@@ -34,6 +34,7 @@
       <div class="wrap">
         <h1>{{ page.hero }}</h1>
         {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+        {% if page.cta %}<p class="hero-cta"><a class="btn btn-alt" href="{{ page.cta_url | default: site.zeffy_url }}">{{ page.cta }}</a></p>{% endif %}
       </div>
     </section>
     {% endif %}
