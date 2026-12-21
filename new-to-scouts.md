@@ -158,16 +158,16 @@ Every youth makes the Scout Promise when they're invested (formally welcomed) in
 <div class="table-scroll">
 <table class="promise">
   <thead>
-    <tr><th>Section</th><th>Promise</th><th>Law</th></tr>
+    <tr><th>Section</th><th>Promise</th><th>Law</th><th>Motto</th></tr>
   </thead>
   <tbody>
-    <tr><th>Beavers<br><small>ages 5 to 7</small></th><td>I promise to be kind and to help take care of the world.</td><td>A Beaver has fun, works hard and helps family and friends.</td></tr>
-    <tr><th>Cubs<br><small>ages 8 to 10</small></th><td>I promise to do my best, to be true to myself, to do my duty to my country; to keep the law of the Wolf Cub Pack, and to do a good turn for somebody every day.</td><td>The Cub respects the Old Wolf; the Cub respects themselves.</td></tr>
-    <tr><th>Scouts and Venturers<br><small>ages 11 to 17</small></th><td>On my honour, I promise that I will do my best, to respect my country and my beliefs, to help other people at all times, and to carry out the spirit of the Scout Law.</td><td>A Scout is helpful and trustworthy, kind and cheerful, considerate and clean, and wise in the use of all resources.</td></tr>
+    <tr><th>Beavers<br><small>ages 5 to 7</small></th><td>I promise to be kind and to help take care of the world.</td><td>A Beaver has fun, works hard and helps family and friends.</td><td>Sharing, Sharing, Sharing</td></tr>
+    <tr><th>Cubs<br><small>ages 8 to 10</small></th><td>I promise to do my best, to be true to myself, to do my duty to my country; to keep the law of the Wolf Cub Pack, and to do a good turn for somebody every day.</td><td>The Cub respects the Old Wolf; the Cub respects themselves.</td><td>Do Your Best</td></tr>
+    <tr><th>Scouts and Venturers<br><small>ages 11 to 17</small></th><td>On my honour, I promise that I will do my best, to respect my country and my beliefs, to help other people at all times, and to carry out the spirit of the Scout Law.</td><td>A Scout is helpful and trustworthy, kind and cheerful, considerate and clean, and wise in the use of all resources.</td><td>Scouts: Be Prepared<br>Venturers: Challenge</td></tr>
   </tbody>
 </table>
 </div>
-<p class="small-note">Wording from <a href="https://www.scouts.ca/about/about.html">Scouts Canada</a>. Adult volunteers make the same Promise as Scouts and Venturers.</p>
+<p class="small-note">Wording from <a href="https://www.scouts.ca/about/about.html">Scouts Canada</a>. Mottos from <a href="https://scoutsca.s3.amazonaws.com/2019/02/brochure-bs-cs-s-vs-rs.pdf">Scouts Canada's section guide</a>. Adult volunteers make the same Promise as Scouts and Venturers.</p>
 
 <div class="callout">
 <strong>Ready to try it?</strong> Email <a href="mailto:82westminsterscouting@gmail.com">82westminsterscouting@gmail.com</a> with your child's age and we'll set up their first free meeting.
