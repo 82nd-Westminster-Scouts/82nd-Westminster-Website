@@ -6,7 +6,7 @@ hero: A year of adventures
 lede: September starts with Family Camp and a fall camp to make the most of the weather. Winter is for learning skills. Spring and summer are when we put them to work, with most of our camps.
 ---
 
-{% include photo.html file="adventures-hero.jpg" wide=true alt="Scouts paddling a canoe on the Caddy Lake canoe trip" idea="Scouts on a canoe trip or a backcountry hike" %}
+{% include photo.html file="adventures-hero.jpg" wide=true alt="Scouts in life jackets holding their canoe paddles on the shore, with canoes beside the river behind them" idea="Scouts on a canoe trip or a backcountry hike" %}
 
 These are the things that happen most years. Exact dates are posted on Scouts Tracker for registered families.
 
@@ -31,7 +31,7 @@ These are the things that happen most years. Exact dates are posted on Scouts Tr
 </ul>
 </div>
 
-{% include photo.html file="adventures-winter.jpg" idea="Winter camp or the Klondike Derby: sleds, snow, a fire" %}
+{% include photo.html file="adventures-winter.jpg" alt="A frozen lake with ice-fishing huts, seen through bare winter branches" idea="Winter camp or the Klondike Derby: sleds, snow, a fire" %}
 
 <div class="season">
 <h2>Spring: get back outside</h2>
@@ -58,6 +58,6 @@ These are the things that happen most years. Exact dates are posted on Scouts Tr
 
 Kids who stay in Scouting into their teens get to do the trips younger kids dream about: planning their own canoe routes, cooking for the group, and leading hikes. Older youth also help run the younger sections, which makes them role models for the little ones.
 
-{% include photo.html file="adventures-leading.jpg" alt="Scouts setting up a tent at summer camp" focus="50% 5%" full=true idea="Older Scouts or Venturers leading younger kids" %}
+{% include photo.html file="adventures-leading.jpg" alt="Scouts gathered around a picnic table under a green tarp at camp, one wearing the 82nd's maroon and green neckerchief" focus="50% 5%" full=true idea="Older Scouts or Venturers leading younger kids" %}
 
 {% include todo.html text="A short trip story written by a Scout or Venturer (a few paragraphs plus 2 or 3 photos) would make this page much stronger." %}

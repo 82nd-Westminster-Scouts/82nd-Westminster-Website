@@ -8,7 +8,11 @@ lede: Everything we wish every family knew before their first meeting, in plain 
 
 ## Try it first: three free meetings
 
-Your child can come to **three meetings for free** before you register. Just [email us](mailto:82westminsterscouting@gmail.com) ahead of time so the leaders know to expect you. (If a section has a wait-list, we'll let you know and add you to it.)
+Your child can come to **three meetings for free** before you register. Just [email us](mailto:82westminsterscouting@gmail.com) ahead of time so the leaders know to expect you.
+
+<div class="callout">
+<strong>Beavers and Cubs have a wait-list.</strong> <a href="mailto:82westminsterscouting@gmail.com">Email us</a> to join it. Want a guaranteed spot? When a parent volunteers as a leader, their child gets one. See <a href="{{ '/volunteer/' | relative_url }}">Volunteer</a>.
+</div>
 
 ## Which section is my child in?
 
@@ -40,6 +44,30 @@ Honestly? Busy, a bit noisy, and often outside. Meetings mix games, skill-buildi
 ## What the year involves
 
 Scouts runs **September to August**. Meetings are weekly, and there are camps and outings through the year, most of them in spring and summer. It's a real commitment, and the kids who stick with it get the most out of it. See [Our Adventures]({{ '/adventures/' | relative_url }}) for the full year.
+
+## Keeping kids safe
+
+Your child's safety comes first. The 82nd follows all of Scouts Canada's safety rules, at every meeting, outing and camp.
+
+<details>
+<summary>How Scouts Canada keeps youth safe</summary>
+<ul>
+  <li><strong>The Two-Scouter rule.</strong> A leader is never alone with a youth. Whenever a Scouter is with a youth, another Scouter must always be present.</li>
+  <li><strong>Every leader is screened.</strong> Adult volunteers go through an application, an interview, reference checks and a police record check that includes a vulnerable sector check. <a href="{{ '/volunteer/' | relative_url }}#how-to-get-started">See the full screening steps</a>.</li>
+  <li><strong>Every leader is trained.</strong> Volunteers complete youth protection training (Respect in Sport) before they start, plus training on spotting and managing risks.</li>
+  <li><strong>A Code of Conduct.</strong> Every volunteer signs <a href="https://www.scouts.ca/resources/bpp/policies/scouts-canada-code-of-conduct-standard.html">Scouts Canada's Code of Conduct</a>.</li>
+  <li><strong>Camps and outings are approved.</strong> The Group Commissioner approves every camp and outing, and each one has enough adults for the number of youth, following Scouts Canada's ratios.</li>
+  <li><strong>Youth help keep it safe.</strong> Youth help plan activities and spot hazards, so they learn to keep themselves and each other safe.</li>
+</ul>
+<h3>If you have a concern</h3>
+<ul>
+  <li>Talk to our Group Commissioner. <a href="mailto:82westminsterscouting@gmail.com">Email us</a> and we'll get back to you.</li>
+  <li>If that isn't possible, or you'd rather go to Scouts Canada directly, call the Scouts Canada Help Centre at <a href="tel:18888553336">1-888-855-3336</a> or email the Safe Scouting Team at <a href="mailto:safety@scouts.ca">safety@scouts.ca</a>.</li>
+  <li>For an urgent safety or youth protection concern, call Scouts Canada's 24-hour line at <a href="tel:18003396643">1-800-339-6643</a>.</li>
+  <li>You can always go to the police or Child and Family Services instead. If a child is in danger right now, call 911.</li>
+</ul>
+<p class="small-note">Source: <a href="https://www.scouts.ca/safety/parents/">Scouts Canada, Safety for parents</a>.</p>
+</details>
 
 ## Common questions
 
@@ -130,16 +158,16 @@ Every youth makes the Scout Promise when they're invested (formally welcomed) in
 <div class="table-scroll">
 <table class="promise">
   <thead>
-    <tr><th>Section</th><th>Promise</th><th>Law</th></tr>
+    <tr><th>Section</th><th>Promise</th><th>Law</th><th>Motto</th></tr>
   </thead>
   <tbody>
-    <tr><th>Beavers<br><small>ages 5 to 7</small></th><td>I promise to be kind and to help take care of the world.</td><td>A Beaver has fun, works hard and helps family and friends.</td></tr>
-    <tr><th>Cubs<br><small>ages 8 to 10</small></th><td>I promise to do my best, to be true to myself, to do my duty to my country; to keep the law of the Wolf Cub Pack, and to do a good turn for somebody every day.</td><td>The Cub respects the Old Wolf; the Cub respects themselves.</td></tr>
-    <tr><th>Scouts and Venturers<br><small>ages 11 to 17</small></th><td>On my honour, I promise that I will do my best, to respect my country and my beliefs, to help other people at all times, and to carry out the spirit of the Scout Law.</td><td>A Scout is helpful and trustworthy, kind and cheerful, considerate and clean, and wise in the use of all resources.</td></tr>
+    <tr><th>Beavers<br><small>ages 5 to 7</small></th><td>I promise to be kind and to help take care of the world.</td><td>A Beaver has fun, works hard and helps family and friends.</td><td>Sharing, Sharing, Sharing</td></tr>
+    <tr><th>Cubs<br><small>ages 8 to 10</small></th><td>I promise to do my best, to be true to myself, to do my duty to my country; to keep the law of the Wolf Cub Pack, and to do a good turn for somebody every day.</td><td>The Cub respects the Old Wolf; the Cub respects themselves.</td><td>Do Your Best</td></tr>
+    <tr><th>Scouts and Venturers<br><small>ages 11 to 17</small></th><td>On my honour, I promise that I will do my best, to respect my country and my beliefs, to help other people at all times, and to carry out the spirit of the Scout Law.</td><td>A Scout is helpful and trustworthy, kind and cheerful, considerate and clean, and wise in the use of all resources.</td><td>Scouts: Be Prepared<br>Venturers: Challenge</td></tr>
   </tbody>
 </table>
 </div>
-<p class="small-note">Wording from <a href="https://www.scouts.ca/about/about.html">Scouts Canada</a>. Adult volunteers make the same Promise as Scouts and Venturers.</p>
+<p class="small-note">Wording from <a href="https://www.scouts.ca/about/about.html">Scouts Canada</a>. Mottos from <a href="https://scoutsca.s3.amazonaws.com/2019/02/brochure-bs-cs-s-vs-rs.pdf">Scouts Canada's section guide</a>. Adult volunteers make the same Promise as Scouts and Venturers.</p>
 
 <div class="callout">
 <strong>Ready to try it?</strong> Email <a href="mailto:82westminsterscouting@gmail.com">82westminsterscouting@gmail.com</a> with your child's age and we'll set up their first free meeting.

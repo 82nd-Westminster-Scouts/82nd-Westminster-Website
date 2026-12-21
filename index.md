@@ -5,7 +5,7 @@ hero: Outdoor adventures that help kids grow into capable, confident, well-round
 lede: The 82nd Westminster is a Scouts group in Winnipeg for kids and teens aged 5 to 18. We meet in Wolseley and welcome families from the West End, the North End and all across Winnipeg.
 ---
 
-{% include photo.html file="home-hero.jpg" wide=true alt="Scouts carrying a canoe along a portage trail on the Caddy Lake canoe trip" idea="Older Scouts paddling a canoe, or a campfire at summer camp" %}
+{% include photo.html file="home-hero.jpg" wide=true alt="Scouts paddling canoes through a rocky channel on the Caddy Lake canoe trip" idea="Older Scouts paddling a canoe, or a campfire at summer camp" %}
 
 <div class="doors">
   <div class="card">
@@ -58,5 +58,7 @@ We're one of very few Scouts groups serving Winnipeg's North End. A big part of 
 | Cubs | 8 to 10 | Tuesday | 6:30 to 8:00 pm |
 | Scouts | 11 to 14 | Wednesday | 6:30 to 8:30 pm |
 | Venturers | 14 to 17 | Wednesday | 6:30 to 8:30 pm |
+
+**Beavers and Cubs have a wait-list.** [Email us](mailto:82westminsterscouting@gmail.com) to join it.
 
 Questions? Email us at [82westminsterscouting@gmail.com](mailto:82westminsterscouting@gmail.com).
